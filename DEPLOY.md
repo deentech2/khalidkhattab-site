@@ -55,7 +55,7 @@ firebase deploy
 
 ## After the first deploy
 
-1. **Point the canonical URL at the real domain.** `index.html` uses `https://drkhaledkhattab.com/` in `<link rel="canonical">`, in `og:image`, and in `sitemap.xml` and `robots.txt`. If the site goes live on a different domain, replace all four.
+1. **Live URL is `https://khalidkhattab-site.pages.dev/`.** It appears in `<link rel="canonical">`, `og:url`, `twitter:url`, `sitemap.xml` and `robots.txt`. If a custom domain is added later, replace all five.
 2. **Check the social card.** Paste the live URL into a WhatsApp chat or the Twitter card validator; the 1200x630 image at `assets/img/og.jpg` should appear.
 3. **Check the radio on a phone.** It should start silently and lift the mute on the first tap or scroll, which is the closest a browser allows to autoplay.
 4. **Check the Arabic switch.** The whole page should flip to RTL, and the tab title should change to Arabic.
